@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1470" height="1000" viewBox="0 0 1470 1000">
+  <title>Wait for it!</title>
+  <g transform="translate(244 0) scale(.866)">
+    <g id="binoculars" transform="translate(560 557) rotate(-2.2)">
+      <g id="caps" fill="#0E2146" transform="rotate(-3 0 -444)">
+        <rect x="-343" y="-512" width="272" height="132" rx="66" />
+        <rect x="67" y="-512" width="272" height="132" rx="66" />
+      </g>
+      <path id="barrels" fill="#009FA5" d="M -504 -110 L -360 -370 C -338 -410 -308 -422 -267 -423 L -173 -425 Q -88 -427 -75 -359 L -34 -160 Q -33 -154 -27 -154 H 24 Q 30 -154 31 -160 L 72 -384 Q 84 -449 158 -452 L 253 -456 Q 316 -459 347 -403 L 504 -110 L 300 0 H -300 Z" />
+      <g id="rims" fill="#0E2146">
+        <circle cx="-294" cy="0" r="252" />
+        <circle cx="294" cy="0" r="252" />
+        <path id="bridge" d="M -110 -110 H 110 V 64.103 H 50.289 A 52 52 0 0 0 -50.289 64.103 H -110 Z" />
+      </g>
+      <g id="lenses" fill="#FCEFD8">
+        <circle cx="-294" cy="0" r="194" />
+        <circle cx="294" cy="0" r="194" />
+      </g>
+      <g id="pupils" fill="#0E2146">
+        <circle cx="-213" cy="-61" r="79" />
+        <circle cx="375" cy="-61" r="79" />
+      </g>
+      <g id="glints" fill="none" stroke="#009FA5" stroke-width="31" stroke-linecap="round">
+        <path d="M -420 -78 A 148 148 0 0 1 -351 -137" />
+        <path d="M 168 -78 A 148 148 0 0 1 237 -137" />
+      </g>
+    </g>
+  </g>
+  <g id="lettering" fill="#0E2146" fill-rule="evenodd" transform="translate(0 764)">
+    <g id="Wait">
+      <path id="W" d="M 7 65 C -7 18 59 10 67 48 L 91 145 L 115 51 C 123 19 168 19 176 51 L 200 145 L 224 48 C 233 10 297 18 283 65 L 238 201 C 226 239 173 239 162 201 L 145 141 L 128 201 C 117 239 64 239 52 201 Z" />
+      <path id="a" transform="translate(275 0)" d="M 110 85 C 122 60 166 66 166 99 V 200 C 166 233 123 239 110 215 C 101 225 87 230 71 230 C 30 230 0 196 0 150 S 30 70 71 70 C 87 70 101 75 110 85 Z M 57 150 C 57 190 112 190 112 150 C 112 110 57 110 57 150 Z" />
+      <g id="first-i" transform="translate(454 0)">
+        <circle cx="31" cy="34" r="31" />
+        <rect x="2" y="77" width="58" height="151" rx="29" />
+      </g>
+      <path id="first-t" transform="translate(527 0)" d="M 20 73 V 56 C 20 18 78 18 78 56 V 73 H 92 C 125 73 125 121 92 121 H 78 V 163 Q 78 179 95 177 C 126 173 132 215 106 225 C 99 228 89 230 78 230 Q 20 230 20 172 V 121 C -7 117 -7 77 20 73 Z" />
+    </g>
+    <g id="for" fill="#007C82" transform="translate(707 0)">
+      <path id="f" d="M 23 73 V 69 Q 23 6 91 6 C 103 6 112 8 119 11 C 146 23 134 62 107 57 Q 80 52 80 73 H 95 C 128 73 128 121 95 121 H 80 V 199 C 80 238 22 238 22 199 V 121 C -7 118 -7 76 23 73 Z" />
+      <path id="o" transform="translate(130 0)" d="M 82 70 C 129 70 164 104 164 150 S 129 230 82 230 S 0 196 0 150 S 35 70 82 70 Z M 55 150 C 55 191 109 191 109 150 C 109 109 55 109 55 150 Z" />
+      <path id="r" transform="translate(308 0)" d="M 0 100 C 0 66 44 60 56 88 Q 69 70 91 70 C 129 70 129 129 93 129 Q 58 129 58 161 V 199 C 58 238 0 238 0 199 Z" />
+    </g>
+    <g id="it" transform="translate(1194 0)">
+      <g id="second-i">
+        <circle cx="31" cy="34" r="31" />
+        <rect x="2" y="77" width="58" height="151" rx="29" />
+      </g>
+      <path id="second-t" transform="translate(73 0)" d="M 20 73 V 56 C 20 18 78 18 78 56 V 73 H 92 C 125 73 125 121 92 121 H 78 V 163 Q 78 179 95 177 C 126 173 132 215 106 225 C 99 228 89 230 78 230 Q 20 230 20 172 V 121 C -7 117 -7 77 20 73 Z" />
+      <g id="exclamation" transform="translate(205 0)">
+        <path d="M -4 60 C -8 14 68 14 64 60 L 57 128 C 54 161 6 161 3 128 Z" />
+        <circle cx="30" cy="197" r="32" />
+      </g>
+    </g>
+  </g>
+</svg>
